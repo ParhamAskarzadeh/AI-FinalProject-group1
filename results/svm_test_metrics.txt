@@ -1,0 +1,6 @@
+accuracy: 0.8045
+precision: 0.7576
+recall: 0.7246
+f1: 0.7407
+roc_auc: 0.8285
+log_loss: 0.4885
